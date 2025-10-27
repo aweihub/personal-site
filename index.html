@@ -2,78 +2,89 @@
 <html>
 
 <head>
-    <!-- Meta, title, CSS, favicons, etc. -->
+    <!-- 页面基础元信息设置，包括字符集、兼容模式、视口、描述、关键词和作者 -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Dmego Home">
     <meta name="keywords" content="Dmego,Homepage">
     <meta name="author" content="Dmego">
+    <!-- 页面标题 -->
     <title>Dmego Home</title>
+    <!-- 引入外部字体和样式表 -->
     <link rel="stylesheet" type="text/css" href="https://unpkg.com/dmego-home-page@latest/assets/css/onlinewebfonts.css"/>
     <link rel="stylesheet" type="text/css" href="https://unpkg.com/dmego-home-page@latest/assets/css/vno.css">
     <link rel="stylesheet" type="text/css" href="https://unpkg.com/dmego-home-page@latest/assets/css/iconfont.css">
+    <!-- 设置苹果设备图标和网页 favicon -->
     <link rel="apple-touch-icon" href="https://unpkg.com/dmego-home-page@latest/apple-touch-icon.png">
     <link rel="icon" href="https://unpkg.com/dmego-home-page@latest/favicon.ico">
 </head>
 
 <body>
+    <!-- 移动端菜单按钮 -->
     <span class="mobile btn-mobile-menu">
         <i class="social iconfont icon-list btn-mobile-menu__icon"></i>
         <i class="social iconfont icon-angleup btn-mobile-close__icon hidden"></i>
     </span>
+    <!-- 页首主面板，包含头像、标题、导航等 -->
     <header id="panel" class="panel-cover">
         <div class="panel-main">
             <div class="panel-main__inner panel-inverted">
                 <div class="panel-main__content">
+                    <!-- 头像和口号区 -->
                     <div class="ih-item circle effect right_to_left">            
                         <a href="#" title="" class="blog-button">
-                            <div class="img"><img src="https://unpkg.com/dmego-home-page@latest/assets/img/logo3.jpg" alt="img" class="js-avatar iUp profilepic"></div>
+                            <div class="img">
+                                <!-- 个人头像图片 -->
+                                <img src="https://unpkg.com/dmego-home-page@latest/assets/img/logo3.jpg" alt="img" class="js-avatar iUp profilepic">
+                            </div>
                             <div class="info iUp">
                                 <div class="info-back">
-                                    <h2> 
-                                        
-                                            Be Brave
-                                        
-                                    </h2>
-                                    <p>
-                                        
-                                            2025 · 勇敢
-                                        
-                                    </p>
+                                    <h2>Be Brave</h2>
+                                    <p>2025 · 勇敢</p>
                                 </div>
                             </div>
                         </a>
                     </div>
+                    <!-- 网站主标题 -->
                     <h1 class="panel-cover__title panel-title iUp">
                         <a href="#" title="Dmego Home">Dmego</a>
                     </h1>
+                    <!-- 副标题 -->
                     <p class="panel-cover__subtitle panel-subtitle iUp">Code Create Life</p>
                     <hr class="panel-cover__divider iUp" />
-                    <p id="description" class="panel-cover__description iUp">如何得与凉风约, 不共尘沙一并来!
+                    <!-- 诗句描述 -->
+                    <p id="description" class="panel-cover__description iUp">
+                        如何得与凉风约, 不共尘沙一并来!
                         <br/>
                         <strong>-「中牟道中」</strong>
                     </p>
+                    <!-- 主导航和社交导航 -->
                     <div class="navigation-wrapper iUp">
                         <div>
+                            <!-- 主导航栏 -->
                             <nav class="cover-navigation cover-navigation--primary">
                                 <ul class="navigation">
                                     <li class="navigation__item">
                                         <a href="/" class="blog-button">首页</a>
                                     </li>
                                     <li class="navigation__item">
+                                        <!-- 博客按钮，点击弹出微信弹窗 -->
                                         <a href="https://dmego.cn" class="blog-button" target="_blank" onclick="event.preventDefault(); showWeChatModal();">博客</a>
                                     </li>
                                     <li class="navigation__item">
+                                        <!-- 简历按钮 -->
                                         <a href="https://r.dmego.cn" class="blog-button" target="_blank" onclick="event.preventDefault();">简历</a>
                                     </li>
                                     <li class="navigation__item">
+                                        <!-- 关于按钮 -->
                                         <a href="https://dmego.cn/about/" class="blog-button" target="_blank" onclick="event.preventDefault();">关于</a>
                                     </li>
                                 </ul>
                             </nav>
                         </div>
                         <div class="iUp">
+                            <!-- 社交媒体导航栏 -->
                             <nav class="cover-navigation navigation--social">
                                 <ul class="navigation">
                                     <li class="navigation__item">
@@ -88,7 +99,6 @@
                                             <span class="label">cnblogs</span>
                                         </a>
                                     </li>
-
                                     <li class="navigation__item">
                                         <a href="https://www.zhihu.com/people/dmego/" title="zhihu" target="_blank">
                                             <i class='social iconfont icon-zhihu'></i>
@@ -96,9 +106,8 @@
                                         </a>
                                     </li>
                                     <li class="navigation__item">
-                                        <!-- 加密的邮箱地址, 请自行修改, 或者改用下方的明文方式 -->
+                                        <!-- 加密邮箱地址，点击后解密跳转 -->
                                         <a href="javascript:decryptEmail('ZG1lYWdvQGdtYWlsLmNvbQ==');" title="email">
-                                        <!-- <a href="test@test.com" title="email"> -->
                                             <i class='social iconfont icon-email'></i>
                                             <span class="label">email</span>
                                         </a>
@@ -109,12 +118,17 @@
                     </div>
                 </div>
             </div>
+            <!-- 面板遮罩层，用于美化背景 -->
             <div class="panel-cover--overlay cover-slate"></div>
         </div>
-        <!-- <div class="beian iUp">
+        <!-- 备案信息（已注释） -->
+        <!--
+        <div class="beian iUp">
             <a class="icp" href="http://www.miitbeian.gov.cn/publish/query/indexFirst.action" target="_blank">XXX</a>
             <a class="gwab" href="http://www.beian.gov.cn/portal/recordQuery" target="_blank">XXX</a>
-        </div> -->
+        </div>
+        -->
+        <!-- 页脚，显示技术支持 -->
         <div class="remark iUp">
             <p class="power">Powered By 
                 <a href="https://github.com/features/actions" target="_blank"> GitHub Actions </a> And 
@@ -122,11 +136,38 @@
             </p>
         </div>
     </header>
-    <!-- WeChat Modal -->
+    <!-- 微信弹窗，默认隐藏，点击博客按钮时显示 -->
     <div id="wechatModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.4); z-index: 1000; justify-content: center; align-items: center; flex-direction: column; opacity: 0; visibility: hidden; transition: opacity 0.3s ease;" onclick="closeWeChatModal()">
         <img src="./assets/img/wechat.jpg" alt="WeChat" style="max-width: 300px; max-height: 300px; border-radius: 10px;" onclick="event.stopPropagation()">
     </div>
+    <!-- 引入主 JS 脚本和图片数据 JSON（带回调参数） -->
     <script type="text/javascript" src="https://unpkg.com/dmego-home-page@latest/assets/js/main.js"></script>
     <script type="text/javascript" src="./assets/json/images.json?cb=getBingImages"></script>
+    <!-- 可选：添加微信弹窗和邮箱解密的 JS 函数 -->
+    <script>
+    // 显示微信弹窗
+    function showWeChatModal() {
+        const modal = document.getElementById('wechatModal');
+        modal.style.display = 'flex';
+        setTimeout(() => {
+            modal.style.opacity = '1';
+            modal.style.visibility = 'visible';
+        }, 10);
+    }
+    // 关闭微信弹窗
+    function closeWeChatModal() {
+        const modal = document.getElementById('wechatModal');
+        modal.style.opacity = '0';
+        modal.style.visibility = 'hidden';
+        setTimeout(() => {
+            modal.style.display = 'none';
+        }, 300);
+    }
+    // 解密邮箱并跳转
+    function decryptEmail(encoded) {
+        const email = atob(encoded);
+        window.location.href = "mailto:" + email;
+    }
+    </script>
 </body>
 </html>
